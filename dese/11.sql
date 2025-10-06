@@ -1,0 +1,1 @@
+SELECT schools.name, expenditures.per_pupil_expenditure, graduation_rates.graduated FROM schools JOIN expenditures, graduation_rates ON expenditures.district_id = schools.district_id AND graduation_rates.school_id = schools.id ORDER BY expenditures.per_pupil_expenditure DESC, schools.name;

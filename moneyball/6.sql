@@ -1,0 +1,1 @@
+SELECT SUM(performances.H) AS "Total Hits", teams.name FROM performances JOIN teams ON teams.id = performances.team_id WHERE performances.year = 2001 GROUP BY performances.team_id ORDER BY SUM(performances.H) DESC LIMIT 5;

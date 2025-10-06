@@ -1,0 +1,1 @@
+SELECT DISTINCT(name) FROM teams JOIN performances,players ON performances.team_id = teams.id AND players.id = performances.player_id WHERE players.first_name = "Satchel" AND players.last_name = "Paige";
